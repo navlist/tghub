@@ -26,6 +26,13 @@
 
 ---
 
+## 📬 联系方式 <a id="联系方式"></a>
+
+- 电报机器人：https://t.me/tgnav_contact_bot
+- 邮箱：[contact@tgnav.com](mailto:contact@tgnav.com)
+
+---
+
 ## 📑 快速目录导航
 
 | 🤖 实用机器人 | 👥 频道与社群 (技术/工具) | 👥 频道与社群 (兴趣/生活) | 📖 推荐与指南 |
