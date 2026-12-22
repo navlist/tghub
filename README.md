@@ -22,6 +22,8 @@
 
 推荐官网访问：**https://tgnav.com**
 
+💡 **提交收录** <a id="提交收录"></a>：请先star后提交issue，每周整理收录~
+
 ---
 
 ## 📑 快速目录导航
@@ -276,6 +278,7 @@
 | <img src="./img/group-cover/news/zhujiwiki_info.jpg" width="32" height="32" alt="主机百科资讯分享" /> [**主机百科资讯分享**](https://t.me/zhujiwiki_info) | 主机百科的主机类信息分享频道。 |
 | <img src="./img/group-cover/news/playstationnewssss.jpg" width="32" height="32" alt="PlayStation 游戏资讯" /> [**PlayStation 游戏资讯**](https://t.me/playstationnewssss) | PlayStation 游戏发售、版本更新与会员资讯转载。 |
 | <img src="./img/group-cover/news/hanacs2.jpg" width="32" height="32" alt="Hana 的 CS 杂谈" /> [**Hana 的 CS 杂谈**](https://t.me/hanacs2) | CS 电竞赛事、战队变动与赛程资讯，含外语转载。 |
+| <img src="./img/group-cover/news/huangjinwaihui1.jpg" width="32" height="32" alt="黄金外汇市场观察" /> [**黄金外汇市场观察**](https://t.me/huangjinwaihui1) | 整理现货黄金（XAU/USD）与主要货币对的盘前观察、每周关键价位速查表和复盘笔记。 |
 
 
 ### AI 人工智能
@@ -433,12 +436,6 @@
 - [收不到短信验证码解决方案](./docs/knowledge/help/code.md)
 - [怎么解除敏感内容限制浏览](./docs/knowledge/help/content-restrict.md)
 - [账号封禁申诉解封方法](./docs/knowledge/help/find-account.md)
-
----
-
-## 💡 提交收录 <a id="提交收录"></a>
-
-请先star后提交issue，每周整理收录~
 
 ---
 
