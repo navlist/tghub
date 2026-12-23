@@ -50,10 +50,15 @@
 
 | 图片 | 名称 | 简介 |
 | :---: | :--- | :--- |
-| [<img src="./img/group-cover/recommend/soso.jpg" width="140" alt="SOSO搜索" />](https://t.me/soso?start=a_6410041675) | [**SOSO搜索**](https://t.me/soso?start=a_6410041675) | 综合资源搜索一网打尽，全能搜索 |
-| [<img src="./img/group-cover/recommend/jiso.jpg" width="140" alt="极搜" />](https://t.me/jiso?start=a_6410041675) | [**极搜**](https://t.me/jiso?start=a_6410041675) | 番号、磁力视频综合资源搜索 |
-| [<img src="./img/group-cover/recommend/kuaisou.jpg" width="140" alt="快搜" />](https://t.me/kuai?start=a_2Y0DFWA) | [**快搜**](https://t.me/kuai?start=a_2Y0DFWA) | 热门视频综合资源搜索 |
-| [<img src="./img/group-cover/recommend/shenma.jpg" width="140" alt="神马搜索" />](https://t.me/smss?start=spread_6410041675) | [**神马搜索**](https://t.me/smss?start=spread_6410041675) | TG中文导航搜索 |
+| [<img src="./img/bot/recommend/8.webp" width="48" height="48" alt="蚂蚁搜索" />](https://t.me/antSeekBot?start=ref_NjQxMDA0MTY3NQ) | [**蚂蚁搜索**](https://t.me/antSeekBot?start=ref_NjQxMDA0MTY3NQ) | Telegram 资源搜索，发送关键词发现你想找的群组、频道、视频、音乐和新闻。 |
+| [<img src="./img/bot/recommend/9.webp" width="48" height="48" alt="微搜" />](https://t.me/weiso?start=a_6410041675) | [**微搜**](https://t.me/weiso?start=a_6410041675) | Telegram 综合资源搜索，发送关键词快速查找群组、频道、视频、音乐和资讯。 |
+| [<img src="./img/bot/recommend/4.webp" width="48" height="48" alt="极搜" />](https://t.me/jiso?start=a_6410041675) | [**极搜**](https://t.me/jiso?start=a_6410041675) | 帮你找到有趣的群、频道、视频、音乐、电影、新闻。 |
+| [<img src="./img/bot/recommend/2.webp" width="48" height="48" alt="神马搜索" />](https://t.me/smss?start=spread_6410041675) | [**神马搜索**](https://t.me/smss?start=spread_6410041675) | 综合资源搜索，还能搜到吃瓜事件 |
+| [<img src="./img/bot/recommend/3.webp" width="48" height="48" alt="快搜" />](https://t.me/kuai?start=a_2Y0DFWA) | [**快搜**](https://t.me/kuai?start=a_2Y0DFWA) | 帮你找到有趣的群、频道、视频、音乐、电影、新闻 |
+| [<img src="./img/bot/recommend/5.webp" width="48" height="48" alt="TG百事通" />](https://t.me/ch_zn?start=referrerid_6410041675) | [**TG百事通**](https://t.me/ch_zn?start=referrerid_6410041675) | Telegram中文问答与综合资源指引机器人，支持社群互动与知识库检索 |
+| [<img src="./img/bot/recommend/6.webp" width="48" height="48" alt="海搜" />](https://t.me/haisou?start=a_6410041675) | [**海搜**](https://t.me/haisou?start=a_6410041675) | 帮助你查找 Telegram 中的公开频道和群组，输入关键词即可浏览相关公开来源。 |
+| [<img src="./img/bot/recommend/7.webp" width="48" height="48" alt="Super搜索" />](https://t.me/Super?start=ref-6410041675) | [**Super搜索**](https://t.me/Super?start=ref-6410041675) | TG必备搜索神器，发现您感兴趣的群组、频道、电影、音乐或机器人。 |
+| [<img src="./img/bot/recommend/1.webp" width="48" height="48" alt="SOSO群组机器人" />](https://t.me/soso?start=a_6410041675) | [**SOSO群组机器人**](https://t.me/soso?start=a_6410041675) | Telegram上最强搜索机器人🔍发送关键词搜索内容，可以拉到群组使用。 |
 
 
 ## 优选推荐
