@@ -18,7 +18,7 @@
 
 ---
 
-**TGHub** 是一个开源的 Telegram 纸飞机电报中文群频道导航库，只精选收录优质、活跃的中文社群、实用 BOT 机器人与应用，帮助用户发现优质内容。
+**TGHub** 是一个开源的 Telegram 纸飞机电报中文群频道导航库，只精选收录优质、活跃的中文社群、实用 BOT 机器人与应用，帮助用户发现优质内容。（欢迎提交issue供收录，只要内容优质无门槛人数限制！）
 
 推荐官网访问：**https://tgnav.com**
 
@@ -59,17 +59,22 @@
 | [<img src="./img/bot/recommend/6.webp" width="48" height="48" alt="海搜" />](https://t.me/haisou?start=a_6410041675) | [**海搜**](https://t.me/haisou?start=a_6410041675) | 帮助你查找 Telegram 中的公开频道和群组，输入关键词即可浏览相关公开来源。 |
 | [<img src="./img/bot/recommend/7.webp" width="48" height="48" alt="Super搜索" />](https://t.me/Super?start=ref-6410041675) | [**Super搜索**](https://t.me/Super?start=ref-6410041675) | TG必备搜索神器，发现您感兴趣的群组、频道、电影、音乐或机器人。 |
 | [<img src="./img/bot/recommend/1.webp" width="48" height="48" alt="SOSO群组机器人" />](https://t.me/soso?start=a_6410041675) | [**SOSO群组机器人**](https://t.me/soso?start=a_6410041675) | Telegram上最强搜索机器人🔍发送关键词搜索内容，可以拉到群组使用。 |
+| [<img src="./img/bot/recommend/10.webp" width="48" height="48" alt="极速极搜" />](https://t.me/jsjs?start=refABE69CBA) | [**极速极搜**](https://t.me/jsjs?start=refABE69CBA) | Telegram 必备资源搜索引擎，发送关键词精准查找群组、频道、视频与音乐。 |
+| [<img src="./img/bot/recommend/11.webp" width="48" height="48" alt="你搜" />](https://t.me/nisou?start=ref_6410041675) | [**你搜**](https://t.me/nisou?start=ref_6410041675) | Telegram 必备资源搜索引擎，发送关键词精准找到群组、频道、视频与音乐。 |
 
 
 ## 优选推荐
 
 | 名称 | 简介 |
 | :--- | :--- |
-| <img src="./img/group-cover/partner/xqdyp.jpg" width="32" height="32" alt="段永平雪球动态实时推送" /> [**段永平雪球动态实时推送**](https://t.me/xqdyp) | 实时监听推送段永平雪球动态与球友精选问答，掌握大佬的观点辅助判断。 |
-| <img src="./img/group-cover/partner/knowbig.jpg" width="32" height="32" alt="你应该知道的那些事" /> [**你应该知道的那些事**](https://t.me/knowbig) | 网罗少有人知道的事，带你打破认知信息差。 |
-| <img src="./img/group-cover/partner/mingxinglive.jpg" width="32" height="32" alt="内娱明星养眼图" /> [**内娱明星养眼图**](https://t.me/mingxinglive) | 每日精选内娱明星高清写真与红毯大片，纯粹养眼治愈。 |
-| <img src="./img/group-cover/partner/lumaohd.jpg" width="32" height="32" alt="加密撸毛交易所活动" /> [**加密撸毛交易所活动**](https://t.me/+dJJG2UZ0WF05MmQ1) | 聚焦 Web3 空投、交易所活动，赚钱快人一步。 |
-| <img src="./img/group-cover/partner/xhothot.jpg" width="32" height="32" alt="今日x热点" /> [**今日x热点**](https://t.me/xhothot) | 快速播报热议爆帖，神评不断、猛料不停，带你紧跟全网风向！ |
+| <img src="./img/group-cover/partner/quarkhot.webp" width="32" height="32" alt="夸克学习副业搞钱指南" /> [**夸克学习副业搞钱指南**](https://t.me/quarkhot) | 每日精选夸克网盘学习资料、AI 实战与副业搞钱干货教程，持续更新。 |
+| <img src="./img/group-cover/partner/tghaogm.webp" width="32" height="32" alt="Telegram账号购买" /> [**Telegram账号购买**](https://tghaogm.com/?ref=WZDBDD&utm_source=tgnav&utm_medium=partner&utm_campaign=home_gold_1) | 提供各地区海外平台账号，助客户批量选购打广告/出海业务。 |
+| <img src="./img/group-cover/partner/todayiosfree.webp" width="32" height="32" alt="iOS 每日限免" /> [**iOS 每日限免**](https://t.me/todayiosfree) | 每日更新国区 & 美区 App Store 限免软件、实用工具、效率神器与游戏限免内购。 |
+| <img src="./img/group-cover/partner/knowbig.webp" width="32" height="32" alt="你应该知道的那些事" /> [**你应该知道的那些事**](https://t.me/knowbig) | 网罗少有人知道的事，带你打破认知信息差。 |
+| <img src="./img/group-cover/partner/switcheveryday.webp" width="32" height="32" alt="switch游戏每日动态" /> [**switch游戏每日动态**](https://t.me/switcheveryday) | 专注 Switch / Switch 2 每日史低折扣、跨服 RMB 换算、新游发售日历与任天堂直面会快讯。 |
+| <img src="./img/group-cover/partner/xqdyp.webp" width="32" height="32" alt="段永平雪球动态实时推送" /> [**段永平雪球动态实时推送**](https://t.me/xqdyp) | 实时监听推送段永平雪球动态与球友精选问答，掌握大佬的观点辅助判断。 |
+| <img src="./img/group-cover/partner/mingxinglive.webp" width="32" height="32" alt="内娱明星养眼图" /> [**内娱明星养眼图**](https://t.me/mingxinglive) | 每日精选内娱明星高清写真与红毯大片，纯粹养眼治愈。 |
+| <img src="./img/group-cover/partner/xhothot.webp" width="32" height="32" alt="今日x热点" /> [**今日x热点**](https://t.me/xhothot) | 快速播报热议爆帖，神评不断、猛料不停，带你紧跟全网风向！ |
 
 
 ## 🤖 实用机器人精选
