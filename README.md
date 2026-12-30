@@ -4,10 +4,10 @@
   </a>
 </p>
 
-<h1 align="center">TGHub - Telegram 中文精选导航</h1>
+<h1 align="center">TGHub - Telegram 纸飞机电报中文群频道导航</h1>
 
 <p align="center">
-  <b>精选优质 Telegram 中文群组、超级频道、实用机器人与新手实战指南</b>
+  <b>精选优质 Telegram纸飞机电报 中文群组、频道、实用机器人与新手实战指南</b>
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 
 ---
 
-**TGHub** 是一个开源的 Telegram 精选中文导航与索引仓库。只精选收录优质、活跃的中文社群、实用 BOT 机器人与应用，帮助用户发现优质内容。
+**TGHub** 是一个开源的 Telegram 纸飞机电报中文群频道导航库，只精选收录优质、活跃的中文社群、实用 BOT 机器人与应用，帮助用户发现优质内容。
 
 推荐官网访问：**https://tgnav.com**
 
