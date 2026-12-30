@@ -50,7 +50,7 @@
 
 | 图片 | 名称 | 简介 |
 | :---: | :--- | :--- |
-| [<img src="./img/bot/recommend/8.webp" width="48" height="48" alt="蚂蚁搜索" />](https://t.me/antSeekBot?start=ref_NjQxMDA0MTY3NQ) | [**蚂蚁搜索**](https://t.me/antSeekBot?start=ref_NjQxMDA0MTY3NQ) | Telegram 资源搜索，发送关键词发现你想找的群组、频道、视频、音乐和新闻。 |
+| [<img src="./img/bot/recommend/8.webp" width="48" height="48" alt="蚂蚁搜索" />](https://t.me/myss?start=u_6znsex) | [**蚂蚁搜索**](https://t.me/myss?start=u_6znsex) | Telegram 资源搜索，发送关键词发现你想找的群组、频道、视频、音乐和新闻。 |
 | [<img src="./img/bot/recommend/9.webp" width="48" height="48" alt="微搜" />](https://t.me/weiso?start=a_6410041675) | [**微搜**](https://t.me/weiso?start=a_6410041675) | Telegram 综合资源搜索，发送关键词快速查找群组、频道、视频、音乐和资讯。 |
 | [<img src="./img/bot/recommend/4.webp" width="48" height="48" alt="极搜" />](https://t.me/jiso?start=a_6410041675) | [**极搜**](https://t.me/jiso?start=a_6410041675) | 帮你找到有趣的群、频道、视频、音乐、电影、新闻。 |
 | [<img src="./img/bot/recommend/2.webp" width="48" height="48" alt="神马搜索" />](https://t.me/smss?start=spread_6410041675) | [**神马搜索**](https://t.me/smss?start=spread_6410041675) | 综合资源搜索，还能搜到吃瓜事件 |
